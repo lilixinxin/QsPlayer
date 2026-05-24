@@ -62,3 +62,7 @@ else()
         ${SWRESAMPLE_LIBRARY}
     )
 endif()
+
+install(TARGETS QtFfmpegPlayer
+    RUNTIME DESTINATION bin
+)
